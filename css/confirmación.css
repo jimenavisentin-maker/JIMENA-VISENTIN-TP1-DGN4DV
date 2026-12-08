@@ -1,0 +1,7 @@
+.imgContacto {
+    background: url(../img/contacto.webp) center/cover no-repeat;
+    width: 100%;
+    height: auto;
+    padding-bottom: 40px;
+    margin: 0;
+}

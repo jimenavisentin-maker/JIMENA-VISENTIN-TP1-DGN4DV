@@ -1,7 +1,26 @@
-.imgContacto {
-    background: url(../img/contacto.webp) center/cover no-repeat;
+.textoContacto{
+    padding-top: 5%;
+    padding-left: 15%;
+    padding-right: 15%;
+    text-align: center;
+    color: black;
+    font-weight:bolder;
     width: 100%;
-    height: auto;
-    padding-bottom: 40px;
-    margin: 0;
+    font-size:large;
+}
+
+.textoContacto2{
+    padding-left: 20%;
+    padding-right: 20%;
+    text-align: center;
+    color: black;
+    font-weight:bolder;
+    width: 100%;
+    font-size:large;
+}
+
+.footerconfirmación{
+    background-color: black;
+    width: 100%;
+    margin-top: auto;
 }
